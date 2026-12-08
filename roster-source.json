@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "matheus-cunha",
+    "first": "Matheus",
+    "last": "Cunha",
+    "number": "10",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896326/media_102559903_102167027.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "amad-diallo",
+    "first": "",
+    "last": "",
+    "number": "16",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896326/media_102559906_102167030.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "shea-lacey",
+    "first": "Shea",
+    "last": "Lacey",
+    "number": "31",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/6364755/media_125919438_125535376.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "bryan-mbeumo",
+    "first": "Bryan",
+    "last": "Mbeumo",
+    "number": "19",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896326/media_102559904_102167026.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "marcus-rashford",
+    "first": "Marcus",
+    "last": "Rashford",
+    "number": "9",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/6364755/media_125919441_125535378.jpg?fmt=webp&f=center&w=1920",
+    "loan": false
+  },
+  {
+    "slug": "benjamin-sesko",
+    "first": "Benjamin",
+    "last": "Šeško",
+    "number": "30",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896326/media_102559907_102167031.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "joshua-zirkzee",
+    "first": "Joshua",
+    "last": "Zirkzee",
+    "number": "11",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896326/media_102559902_102167028.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "carlos-baleba",
+    "first": "Carlos",
+    "last": "Baleba",
+    "number": "20",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/5955367/media_120963187_120576617.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "bruno-fernandes",
+    "first": "Bruno",
+    "last": "Fernandes",
+    "number": "8",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896330/media_102559977_102167101.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "jack-fletcher",
+    "first": "Jack",
+    "last": "Fletcher",
+    "number": "38",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896330/media_102559978_102167102.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "tyler-fletcher",
+    "first": "Tyler",
+    "last": "Fletcher",
+    "number": "39",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896330/media_102559982_102167106.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "kobbie-mainoo",
+    "first": "Kobbie",
+    "last": "Mainoo",
+    "number": "37",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896330/media_102559979_102167103.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "mason-mount",
+    "first": "Mason",
+    "last": "Mount",
+    "number": "7",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896330/media_102559976_102167100.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "andrey-santos",
+    "first": "Andrey",
+    "last": "Santos",
+    "number": "17",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/5330430/media_113637564_113246603_compressed.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "youri-tielemans",
+    "first": "Youri",
+    "last": "Tielemans",
+    "number": "18",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/5368351/media_114350399_113959456.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "manuel-ugarte",
+    "first": "Manuel",
+    "last": "Ugarte",
+    "number": "25",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896330/media_102559981_102167105.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "harry-amass",
+    "first": "Harry",
+    "last": "Amass",
+    "number": "41",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/6364755/media_125919440_125535377_compressed.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "patrick-dorgu",
+    "first": "Patrick",
+    "last": "Chinazaekpere Dorgu",
+    "number": "13",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896325/media_102559867_102166991.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "diogo-dalot",
+    "first": "Diogo",
+    "last": "Dalot",
+    "number": "2",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896325/media_102559860_102166986.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "matthijs-de-ligt",
+    "first": "Matthijs",
+    "last": "de Ligt",
+    "number": "4",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896325/media_102559865_102166989.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "ayden-heaven",
+    "first": "Ayden",
+    "last": "Heaven",
+    "number": "26",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896325/media_102559872_102166996.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "harry-maguire",
+    "first": "Harry",
+    "last": "Maguire",
+    "number": "5",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896325/media_102559861_102166984.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "lisandro-martinez",
+    "first": "Lisandro",
+    "last": "Martínez",
+    "number": "6",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896325/media_102559864_102166988.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "noussair-mazraoui",
+    "first": "Noussair",
+    "last": "Mazraoui",
+    "number": "3",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896325/media_102559862_102166985.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "luke-shaw",
+    "first": "Luke",
+    "last": "Shaw",
+    "number": "23",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896325/media_102559870_102166995.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "leny-yoro",
+    "first": "Leny",
+    "last": "Yoro",
+    "number": "15",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896325/media_102559869_102166993_compressed.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "karl-darlow",
+    "first": "Karl",
+    "last": "Darlow",
+    "number": "12",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/5336994/media_113873039_113482082.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "tom-heaton",
+    "first": "Tom",
+    "last": "Heaton",
+    "number": "22",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896327/media_102559945_102167073.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "senne-lammens",
+    "first": "Senne",
+    "last": "Lammens",
+    "number": "1",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896327/media_102559948_102167072.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  },
+  {
+    "slug": "dermot-mee",
+    "first": "Dermot",
+    "last": "Mee",
+    "number": "45",
+    "image": "https://dynamic-crop-cdn.scoreplay.io/472/4896327/media_102559949_102167071.jpg?fmt=webp&f=center&w=720&h=981",
+    "loan": false
+  }
+]

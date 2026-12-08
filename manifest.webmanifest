@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "红魔卡牌俱乐部",
+  "short_name": "红魔卡牌",
+  "description": "撕开卡包，收集曼联现役球员，打造你的梦剧场十一人。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#101111",
+  "background_color": "#101111",
+  "icons": [
+    {"src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
