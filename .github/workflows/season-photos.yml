@@ -1,0 +1,20 @@
+name: Research dated season portraits
+on:
+  push:
+    branches: ['research/season-photos-*']
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect dated public image records
+        run: python3 research/collect-season-photos.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dated-season-photos
+          path: research/photo-output
+          retention-days: 3
