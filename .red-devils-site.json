@@ -1,6 +1,6 @@
 {
   "name": "Red Devils Card Club",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "schemaVersion": 2,
   "playerCount": 108,
   "playerSeasonCardCount": 355,
@@ -9,6 +9,8 @@
   "packCount": 58,
   "libraryPlayerCount": 335,
   "libraryPlayerSeasonCount": 1230,
+  "urCount": 7,
+  "rarityReview": "2026-12-09",
   "sourceSnapshot": "2026-12-08",
   "siteUrl": "https://yangstroem.github.io/red-devils-card-club/"
 }
