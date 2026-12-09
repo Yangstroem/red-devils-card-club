@@ -1,0 +1,19 @@
+name: Historical official portrait research
+on:
+  push:
+    branches: ['research/historical-portraits-*']
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 research/research-historical-photos.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: historical-photos
+          path: research/historical-output
+          retention-days: 3
