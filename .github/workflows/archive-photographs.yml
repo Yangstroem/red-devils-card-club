@@ -1,0 +1,23 @@
+name: Complete Manchester United historical photo archive
+on:
+  push:
+    branches: ['research/archive-photographs-*']
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet lxml pillow
+      - run: python3 research/scripts/import-historical-archive.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: united-archive-photographs
+          path: |
+            research/knowledge-base/historical-archive-sources.json
+            research/knowledge-base/historical-photo-candidates.json
+            research/knowledge-base/raw/dated-archive-images
+          retention-days: 3
