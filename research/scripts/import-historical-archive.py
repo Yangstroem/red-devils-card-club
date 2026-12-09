@@ -4,7 +4,7 @@ import argparse,base64,concurrent.futures as futures,datetime as dt,gzip,hashlib
 from pathlib import Path
 from lxml import html
 from PIL import Image
-ROOT=Path(__file__).resolve().parents[1];KB=ROOT/'knowledge-base';BASE='https://www.sporting-heroes.net';RAW=KB/'raw/dated-archive';RAW.mkdir(exist_ok=True)
+ROOT=Path(__file__).resolve().parents[1];KB=ROOT/'knowledge-base';BASE='https://www.sporting-heroes.net';RAW=KB/'raw/dated-archive';RAW.mkdir(exist_ok=True,parents=True)
 PHOTO=KB/'raw/dated-archive-images';PHOTO.mkdir(exist_ok=True)
 people=json.loads((KB/'people.json').read_text());cards=json.loads((KB/'cards.json').read_text());existing=json.loads((KB/'season-photo-curations.json').read_text());by_card={c['id']:c for c in cards};by_person={p['id']:p for p in people if 'player' in p['roles']}
 anchors=json.loads((KB/'curations.json').read_text())['ratingAnchors'];priority=['ronaldo_cristiano','rooney_wayne','cantona_eric','beckham_david','giggs_ryan','scholes_paul','keane_roy','schmeichel_peter','robson_bryan','hughes_mark','bruce_steve','pallister_gary','irwin_denis','van_nistelrooy_ruud','ferdinand_rio','vidic_nemanja','van_der_sar_edwin','cole_andrew','yorke_dwight','sheringham_teddy','stam_jaap','neville_gary','solskjaer_ole_gunnar']
